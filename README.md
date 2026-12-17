@@ -74,6 +74,23 @@ make install
 
 ---
 
+### Generate without opening the terminal UI
+
+Use `python3 -m mazegen --no-ui config.txt` from the source checkout. With a
+fixed `SEED`, the same config produces the same hex output. The path in
+`OUTPUT_FILE` is relative to the current working directory.
+
+To try a wheel, build and install it in a fresh virtual environment. Change to a
+directory outside the source checkout before running the installed command;
+pass an absolute path to a config file if needed.
+
+```bash
+make build
+python3 -m pip install dist/mazegen-*.whl
+a-maze-ing --help
+a-maze-ing --no-ui /path/to/config.txt
+```
+
 ## Configuration File
 
 The program takes a single argument: a plain text config file with `KEY=VALUE` pairs.  

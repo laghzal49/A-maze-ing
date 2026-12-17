@@ -29,6 +29,12 @@ dev = [
     "mypy>=1.0.0",
 ]
 
+[project.scripts]
+a-maze-ing = "a_maze_ing:main"
+
+[tool.setuptools]
+py-modules = ["a_maze_ing"]
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["mazegen*"]
